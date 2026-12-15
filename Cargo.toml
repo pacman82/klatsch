@@ -70,4 +70,4 @@ lto = true
 # detect change and trigger rebuilds.
 blake3 = "1.8.7"
 # Used to walk all the sources and build artifacts of the UI.
-walkdir = "2.5.0"
+walkdir = "3.1.0"
